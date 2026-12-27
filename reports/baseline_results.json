@@ -1,0 +1,15 @@
+{
+    "model": "XGBoost",
+    "default_threshold": 0.5,
+    "business_threshold": 0.16,
+    "fn_cost": 5,
+    "fp_cost": 1,
+    "test_precision": 0.36398590195450176,
+    "test_recall": 0.5665835411471322,
+    "test_f1": 0.4432305891533359,
+    "test_business_loss": 6330,
+    "test_true_negatives": 26010,
+    "test_false_positives": 1985,
+    "test_false_negatives": 869,
+    "test_true_positives": 1136
+}

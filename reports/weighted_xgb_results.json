@@ -1,0 +1,15 @@
+{
+    "model": "XGBoost_Class_Weighted",
+    "scale_pos_weight": 13.960728088766986,
+    "threshold": 0.5,
+    "test_precision": 0.2177610483758539,
+    "test_recall": 0.7790523690773067,
+    "test_f1": 0.340379167574635,
+    "test_roc_auc": 0.8693430916368662,
+    "test_pr_auc": 0.40489354781105263,
+    "test_business_loss": 7826,
+    "tn": 22384,
+    "fp": 5611,
+    "fn": 443,
+    "tp": 1562
+}
